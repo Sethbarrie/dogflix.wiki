@@ -1,16 +1,16 @@
 
-- [] Saving basic images for movies to indexedDB to reduce load on AWS
+- [ ] Saving basic images for movies to indexedDB to reduce load on AWS
 
-- [] localstorage persist on chrome. Possibly cookies
+- [ ] localstorage persist on chrome. Possibly cookies
 
-- [] visual carousel. Form and function
+- [ ] visual carousel. Form and function
 
-- [] duck mode
+- [ ] duck mode
 
-- [] Additional seeding
+- [ ] Additional seeding
 
-- [] able to swap to react videos seamlessly
+- [ ] able to swap to react videos seamlessly
 
-- [] Add redundancy to css
+- [ ] Add redundancy to css
 
-- [] Clean up and annotate
+- [ ] Clean up and annotate
