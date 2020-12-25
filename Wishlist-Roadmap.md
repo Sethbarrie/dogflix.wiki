@@ -24,3 +24,9 @@
 - [ ] Add search with Fuzzy typing?
 
 - [ ] Clean up and annotate
+
+- [ ] Add testing
+
+- [ ] Navigate website with keyboard/Accessibility mode
+
+- [ ] Load more carousels as user scrolls down capping at 30 or so
